@@ -1,0 +1,19 @@
+.layout {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #040c1c 0%, #091a3a 35%, #071229 100%);
+  color: var(--color-light);
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  padding: 0 1.5rem;
+}
+
+.pageContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+}
+

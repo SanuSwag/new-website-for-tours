@@ -1,0 +1,36 @@
+[
+  {
+    "id": "blog-001",
+    "slug": "48-hours-in-dubai-luxury-itinerary",
+    "title": "48 Hours in Dubai: A Luxury Itinerary for Jetsetters",
+    "excerpt": "From sky-high breakfasts to sunset yacht cruises, here is how to spend two unforgettable days in Dubai.",
+    "content": "Start your morning with breakfast at The View Palm Jumeirah before heading to the Dubai Frame for sweeping city perspectives. In the afternoon, explore AYA Universe and the Museum of the Future for immersive storytelling. Day two is all about the water – charter a private yacht for a Palm cruise, then indulge in dinner in the sky as the skyline lights up.\n\nOur concierge team recommends finishing the experience with a premium desert safari featuring Sonara Camp for curated gastronomy, live entertainment and stargazing away from the city lights.",
+    "author": "Blue Horizon Concierge",
+    "publishedAt": "2025-10-12T08:00:00.000Z",
+    "featuredImage": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=80",
+    "tags": ["Dubai", "Luxury Travel", "Itinerary"]
+  },
+  {
+    "id": "blog-002",
+    "slug": "ultimate-abu-dhabi-grand-prix-weekend",
+    "title": "The Ultimate Abu Dhabi Grand Prix Weekend",
+    "excerpt": "Trackside action, mega yachts and after-race glamour – how to experience the Formula 1 finale in style.",
+    "content": "Secure premium hospitality on the Lotus Mega Yacht for unobstructed track views, curated cuisine and headline DJs. Between sessions, explore Louvre Abu Dhabi and the National Aquarium for a culture-meets-lifestyle blend. Evenings are best spent at Yas Marina’s lounges or a private dinner cruise with the circuit illuminated.\n\nOur travel designers coordinate transfers, race tickets and exclusive add-ons including pit-lane walks, meet-and-greets with racing legends and bespoke dining across the weekend.",
+    "author": "Sophia Karim",
+    "publishedAt": "2025-09-20T10:30:00.000Z",
+    "featuredImage": "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=1400&q=80",
+    "tags": ["Abu Dhabi", "Formula 1", "Events"]
+  },
+  {
+    "id": "blog-003",
+    "slug": "family-fun-dubai-parks-resorts",
+    "title": "Family Fun: Making the Most of Dubai Parks & Resorts",
+    "excerpt": "LEGOLAND, Motiongate and Riverland – how to curate a stress-free family getaway in Dubai.",
+    "content": "Begin with LEGOLAND Dubai for brick-filled adventures and water park fun before moving to Motiongate’s Hollywood-themed thrill rides. Breaks are easy with shaded lounges, premium dining and concierge-arranged stroller rentals.\n\nExtend the trip with a visit to The Green Planet and Dubai Miracle Garden for lush, family-friendly experiences. Blue Horizon handles transfers, fast-track access and private character meet-and-greets so parents can simply enjoy the smiles.",
+    "author": "Amelia Brooks",
+    "publishedAt": "2025-08-05T09:15:00.000Z",
+    "featuredImage": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1400&q=80",
+    "tags": ["Family Travel", "Theme Parks", "Dubai"]
+  }
+]
+

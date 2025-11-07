@@ -1,0 +1,121 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.intro {
+  padding: 4rem 1.5rem 0;
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.introCard {
+  background: rgba(10, 24, 52, 0.75);
+  border-radius: 20px;
+  padding: 1.75rem;
+  border: 1px solid rgba(200, 148, 39, 0.14);
+  box-shadow: 0 16px 32px rgba(5, 9, 20, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.introIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgba(248, 209, 118, 0.18);
+  color: var(--color-secondary);
+  font-size: 1.3rem;
+}
+
+.introTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.servicesSection {
+  background: radial-gradient(circle at top left, rgba(12, 32, 72, 0.65), transparent 60%);
+  padding: 4rem 1.5rem;
+}
+
+.ctaBanner {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(6, 18, 41, 0.9), rgba(3, 12, 28, 0.9));
+  border: 1px solid rgba(200, 148, 39, 0.2);
+  border-radius: 24px;
+  padding: 2.5rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  align-items: center;
+  box-shadow: 0 24px 48px rgba(5, 9, 20, 0.55);
+}
+
+.ctaTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.ctaText {
+  color: rgba(245, 247, 251, 0.7);
+  line-height: 1.5;
+}
+
+.ctaActions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ctaPrimary,
+.ctaSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.ctaPrimary {
+  background: linear-gradient(135deg, var(--color-secondary), #f8d176);
+  color: var(--color-dark);
+}
+
+.ctaSecondary {
+  border: 1px solid rgba(200, 148, 39, 0.5);
+  color: rgba(245, 247, 251, 0.85);
+}
+
+.loading,
+.error {
+  color: rgba(245, 247, 251, 0.75);
+  text-align: center;
+  padding: 1.5rem 0;
+}
+

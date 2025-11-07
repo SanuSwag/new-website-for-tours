@@ -1,0 +1,98 @@
+.footer {
+  background: linear-gradient(180deg, #08122e 0%, #050914 100%);
+  color: rgba(245, 247, 251, 0.92);
+  padding: 3.5rem 1.5rem 2rem;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-secondary);
+}
+
+.description {
+  color: rgba(245, 247, 251, 0.7);
+  line-height: 1.6;
+}
+
+.columnTitle {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: rgba(245, 247, 251, 0.85);
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+}
+
+.link,
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(245, 247, 251, 0.7);
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.link:hover {
+  color: var(--color-secondary);
+  transform: translateX(4px);
+}
+
+.divider {
+  max-width: 1200px;
+  margin: 2rem auto 1rem;
+  height: 1px;
+  background: rgba(245, 247, 251, 0.12);
+}
+
+.bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: rgba(245, 247, 251, 0.5);
+  font-size: 0.85rem;
+}
+
+.socials {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.socialLink {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(245, 247, 251, 0.1);
+  color: rgba(245, 247, 251, 0.9);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.socialLink:hover {
+  background: var(--color-secondary);
+  color: var(--color-dark);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 720px) {
+  .bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+

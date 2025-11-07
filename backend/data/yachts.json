@@ -1,0 +1,103 @@
+[
+  {
+    "id": "yacht-001",
+    "slug": "majesty-56-luxury-yacht",
+    "name": "Majesty 56 Luxury Yacht",
+    "capacity": 20,
+    "pricePerHour": 1800,
+    "currency": "AED",
+    "length": "56 ft",
+    "buildYear": 2021,
+    "crew": "Captain + 2 crew",
+    "description": "A beautifully refitted Majesty 56 ideal for celebrations around Palm Jumeirah with spacious decks, indoor lounge and premium sound system.",
+    "featuredImage": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "Spacious flybridge",
+      "Indoor saloon with dining area",
+      "Premium Bluetooth sound",
+      "Complimentary soft drinks & ice"
+    ],
+    "availabilityStatus": "available"
+  },
+  {
+    "id": "yacht-002",
+    "slug": "lotus-mega-yacht",
+    "name": "Lotus Mega Yacht",
+    "capacity": 400,
+    "pricePerHour": 9500,
+    "currency": "AED",
+    "length": "220 ft",
+    "buildYear": 2017,
+    "crew": "Captain + 12 crew",
+    "description": "Dubai’s iconic Lotus Mega Yacht featuring multiple decks, infinity pool, VIP lounges and live entertainment for large-scale events.",
+    "featuredImage": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "Infinity pool & jacuzzi",
+      "VIP and Sky lounges",
+      "Live entertainment stage",
+      "Gourmet catering kitchens"
+    ],
+    "availabilityStatus": "available"
+  },
+  {
+    "id": "yacht-003",
+    "slug": "azimut-68-sport",
+    "name": "Azimut 68 Sport",
+    "capacity": 28,
+    "pricePerHour": 2400,
+    "currency": "AED",
+    "length": "68 ft",
+    "buildYear": 2019,
+    "crew": "Captain + 3 crew",
+    "description": "Stylish Azimut 68 with expansive sunbed lounge, air-conditioned interiors and optional barbecue chef for relaxed cruising.",
+    "featuredImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "Sun deck lounge & sunbeds",
+      "Indoor saloon with dining",
+      "BBQ grill station",
+      "Watersports add-ons available"
+    ],
+    "availabilityStatus": "maintenance"
+  },
+  {
+    "id": "yacht-004",
+    "slug": "princess-95-vip",
+    "name": "Princess 95 VIP",
+    "capacity": 45,
+    "pricePerHour": 3600,
+    "currency": "AED",
+    "length": "95 ft",
+    "buildYear": 2020,
+    "crew": "Captain + 4 crew",
+    "description": "Ultra-luxurious Princess 95 with multiple entertainment decks, ensuite cabins and a spacious flybridge perfect for upscale events.",
+    "featuredImage": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "Flybridge bar & lounge",
+      "Four ensuite cabins",
+      "BOSE surround sound",
+      "Fine dining setup"
+    ],
+    "availabilityStatus": "available"
+  }
+]
+

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "car-001",
+    "slug": "lamborghini-huracan-evo",
+    "name": "Lamborghini Huracán EVO",
+    "brand": "Lamborghini",
+    "pricePerDay": 5200,
+    "currency": "AED",
+    "available": true,
+    "transmission": "Automatic",
+    "seats": 2,
+    "description": "Cutting-edge supercar with 640 HP, striking design and premium Alcantara interiors for an unforgettable Dubai drive.",
+    "featuredImage": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": [
+      "640 HP V10 engine",
+      "Launch control & sports exhaust",
+      "Apple CarPlay integration",
+      "Full insurance & delivery included"
+    ]
+  },
+  {
+    "id": "car-002",
+    "slug": "rolls-royce-ghost",
+    "name": "Rolls-Royce Ghost",
+    "brand": "Rolls-Royce",
+    "pricePerDay": 4500,
+    "currency": "AED",
+    "available": false,
+    "transmission": "Automatic",
+    "seats": 4,
+    "description": "Timeless luxury sedan with starlight roof, rear executive lounge seats and whisper-quiet cabin.",
+    "featuredImage": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": [
+      "Rear executive seating",
+      "Ambient starlight headliner",
+      "Bespoke sound system",
+      "Complimentary chauffeur on request"
+    ]
+  },
+  {
+    "id": "car-003",
+    "slug": "mercedes-g63-amg",
+    "name": "Mercedes-Benz G63 AMG",
+    "brand": "Mercedes-Benz",
+    "pricePerDay": 2800,
+    "currency": "AED",
+    "available": true,
+    "transmission": "Automatic",
+    "seats": 5,
+    "description": "Iconic G-Wagon with handcrafted AMG performance and refined interior comforts for city or desert drives.",
+    "featuredImage": "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1593267841968-962825d5149c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1523983254937-b3d18e61fb3a?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": [
+      "577 HP biturbo V8",
+      "Burmester surround sound",
+      "360° camera & off-road modes",
+      "Complimentary delivery in Dubai"
+    ]
+  },
+  {
+    "id": "car-004",
+    "slug": "range-rover-autobiography",
+    "name": "Range Rover Autobiography",
+    "brand": "Land Rover",
+    "pricePerDay": 1900,
+    "currency": "AED",
+    "available": true,
+    "transmission": "Automatic",
+    "seats": 5,
+    "description": "Flagship luxury SUV offering serene comfort, panoramic roof and adaptive dynamics.",
+    "featuredImage": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": [
+      "Executive rear seating",
+      "Panoramic glass roof",
+      "Meridian reference audio",
+      "Complimentary child seats on request"
+    ]
+  },
+  {
+    "id": "car-005",
+    "slug": "porsche-911-carrera-s",
+    "name": "Porsche 911 Carrera S",
+    "brand": "Porsche",
+    "pricePerDay": 2600,
+    "currency": "AED",
+    "available": false,
+    "transmission": "Automatic",
+    "seats": 4,
+    "description": "Rear-engine performance icon delivering razor-sharp handling and everyday usability.",
+    "featuredImage": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": [
+      "Sport Chrono package",
+      "Adaptive sports seats",
+      "BOSE surround audio",
+      "Track-day support available"
+    ]
+  },
+  {
+    "id": "car-006",
+    "slug": "cadillac-escalade-esv",
+    "name": "Cadillac Escalade ESV",
+    "brand": "Cadillac",
+    "pricePerDay": 1500,
+    "currency": "AED",
+    "available": true,
+    "transmission": "Automatic",
+    "seats": 7,
+    "description": "Stretched Escalade with lounge-style seating, rear-seat entertainment and perfect for VIP transfers or family escapes.",
+    "featuredImage": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": [
+      "Captain chairs & third row",
+      "Rear-seat entertainment",
+      "Wireless charging & Wi-Fi",
+      "Professional chauffeur option"
+    ]
+  }
+]
+
