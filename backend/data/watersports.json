@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ws-001",
+    "slug": "sunrise-jet-ski-ride",
+    "name": "Sunrise Jet Ski Ride",
+    "description": "Capture sunrise across Dubai Marina with a guided jet ski sprint past Ain Dubai and JBR.",
+    "priceFrom": 650,
+    "currency": "AED",
+    "duration": "30 minutes",
+    "featuredImage": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": ["Guide escort", "Photo package", "Waterproof lockers"],
+    "category": "Jet Ski",
+    "bestSeller": true
+  },
+  {
+    "id": "ws-002",
+    "slug": "premium-parasailing",
+    "name": "Premium Parasailing",
+    "description": "Enjoy a smooth parasailing session with skyline views of Palm Jumeirah and Atlantis.",
+    "priceFrom": 750,
+    "currency": "AED",
+    "duration": "45 minutes",
+    "featuredImage": "https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": ["Insurance included", "Hotel transfers optional"],
+    "category": "Parasailing",
+    "bestSeller": false
+  },
+  {
+    "id": "ws-003",
+    "slug": "flyboard-obstacle-session",
+    "name": "Flyboard Obstacle Session",
+    "description": "Master flips and balance tricks with a dedicated instructor guiding you through a floating obstacle course.",
+    "priceFrom": 980,
+    "currency": "AED",
+    "duration": "60 minutes",
+    "featuredImage": "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1522199990976-79f9b6aee0c2?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": ["One-to-one coaching", "GoPro footage"],
+    "category": "Flyboard",
+    "bestSeller": true
+  }
+]

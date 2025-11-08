@@ -23,9 +23,11 @@ export function ServicesPage() {
           <div className={styles.state}>Unable to load services at the moment.</div>
         ) : services && services.length > 0 ? (
           <div className={styles.grid}>
-            {services.map((service) => (
-              <ServiceCard key={service.id} service={service} />
-            ))}
+            {[...services]
+              .sort((a, b) => Number(b.bestSeller ?? false) - Number(a.bestSeller ?? false))
+              .map((service) => (
+                <ServiceCard key={service.id} service={service} />
+              ))}
           </div>
         ) : (
           <div className={styles.state}>Check back soon for new experiences.</div>

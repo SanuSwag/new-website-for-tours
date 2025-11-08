@@ -8,33 +8,42 @@ import {
   FaYoutube,
 } from 'react-icons/fa';
 import styles from './Footer.module.css';
+import { useContent } from '../../hooks/useContent';
+import logoWhite from '../../assets/logo-goblue-white.svg';
 
 export function Footer() {
+  const { content } = useContent();
+
   return (
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <div>
-          <div className={styles.brand}>Blue Horizon Travel</div>
-          <p className={styles.description}>
-            Premium tours, curated yacht experiences, and luxury car rentals
-            across the UAE. Tailored journeys with impeccable service, every
-            time.
-          </p>
+          <div className={styles.brandRow}>
+            <img src={logoWhite} alt={content['brand.name']} className={styles.brandLogo} />
+            <div>
+              <div className={styles.brandName}>{content['brand.name']}</div>
+              <div className={styles.brandTagline}>{content['brand.tagline']}</div>
+            </div>
+          </div>
+          <p className={styles.description}>{content['footer.description']}</p>
         </div>
 
         <div>
           <div className={styles.columnTitle}>Quick Links</div>
           <Link className={styles.link} to="/services">
-            Our Services
+            Services
           </Link>
           <Link className={styles.link} to="/yachts">
-            Book a Yacht
+            Yacht Rental
+          </Link>
+          <Link className={styles.link} to="/watersports">
+            Water Sports
           </Link>
           <Link className={styles.link} to="/cars">
-            Luxury Car Fleet
+            Rent a Car
           </Link>
           <Link className={styles.link} to="/blog">
-            Travel Blog
+            Blog
           </Link>
         </div>
 
@@ -42,19 +51,19 @@ export function Footer() {
           <div className={styles.columnTitle}>Contact</div>
           <div className={styles.contact}>
             <FaPhone />
-            <a href="tel:+971505785164" className={styles.link}>
-              +971 50 578 5164
+            <a href={content['contact.phoneLink']} className={styles.link}>
+              {content['contact.phone']}
             </a>
           </div>
           <div className={styles.contact}>
             <FaEnvelope />
-            <a href="mailto:hello@bluehorizontravel.com" className={styles.link}>
-              hello@bluehorizontravel.com
+            <a href={`mailto:${content['contact.email']}`} className={styles.link}>
+              {content['contact.email']}
             </a>
           </div>
           <div className={styles.contact}>
             <FaMapMarkerAlt />
-            <span>Dubai Marina, Dubai, UAE</span>
+            <span>{content['contact.address']}</span>
           </div>
         </div>
       </div>
@@ -62,7 +71,7 @@ export function Footer() {
       <div className={styles.divider} />
 
       <div className={styles.bottom}>
-        <span>© {new Date().getFullYear()} Blue Horizon Travel. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} {content['brand.name']}. All rights reserved.</span>
         <div className={styles.socials}>
           <a
             className={styles.socialLink}

@@ -4,6 +4,7 @@ import type { Car } from '../types';
 import { asyncHandler } from '../utils/asyncHandler';
 import { readCollection, writeCollection } from '../utils/fileDb';
 import { uniqueSlug } from '../utils/slugify';
+import { requireAdmin } from '../middleware/requireAdmin';
 
 const router = express.Router();
 
@@ -32,6 +33,7 @@ router.get(
 
 router.post(
   '/',
+  requireAdmin,
   asyncHandler(async (req, res) => {
     const incoming = req.body as Partial<Car>;
 
@@ -54,6 +56,7 @@ router.post(
       featuredImage: incoming.featuredImage ?? '',
       gallery: incoming.gallery ?? [],
       features: incoming.features ?? [],
+      bestSeller: incoming.bestSeller ?? false,
     };
 
     if (incoming.brand !== undefined) {
@@ -74,6 +77,7 @@ router.post(
 
 router.put(
   '/:id',
+  requireAdmin,
   asyncHandler(async (req, res) => {
     const { id } = req.params;
     const updates = req.body as Partial<Car>;
@@ -105,6 +109,8 @@ router.put(
       ...current,
       ...sanitizedUpdates,
       slug: nextSlug,
+      bestSeller:
+        updates.bestSeller !== undefined ? updates.bestSeller : current.bestSeller ?? false,
     };
 
     cars[index] = updated;
@@ -115,6 +121,7 @@ router.put(
 
 router.delete(
   '/:id',
+  requireAdmin,
   asyncHandler(async (req, res) => {
     const { id } = req.params;
     const cars = await readCollection<Car>('cars');

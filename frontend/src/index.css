@@ -1,19 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
 
 :root {
-  --color-primary: #0b1d42;
-  --color-secondary: #c89427;
-  --color-dark: #040c1c;
-  --color-light: #f5f7fb;
-  --color-muted: rgba(245, 247, 251, 0.7);
-  --font-sans: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --color-primary: #0b1537;
+  --color-secondary: #f2b348;
+  --color-accent: #4f9dfc;
+  --color-dark: #040915;
+  --color-light: #f7f9ff;
+  --color-muted: rgba(247, 249, 255, 0.7);
+  --surface-glass: rgba(12, 22, 48, 0.75);
+  --surface-overlay: rgba(13, 23, 52, 0.55);
+  --surface-highlight: rgba(242, 179, 72, 0.12);
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
   --font-serif: 'Playfair Display', 'Times New Roman', serif;
-  font-family: var(--font-sans);
-  background-color: var(--color-dark);
-  color: var(--color-light);
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
 *,
@@ -25,7 +23,13 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--color-dark);
+  font-family: var(--font-sans);
+  background: radial-gradient(circle at top left, rgba(79, 157, 252, 0.12), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(242, 179, 72, 0.16), transparent 45%), var(--color-dark);
+  color: var(--color-light);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 a {
@@ -65,4 +69,5 @@ input,
 textarea,
 select {
   font-family: inherit;
+  color: inherit;
 }

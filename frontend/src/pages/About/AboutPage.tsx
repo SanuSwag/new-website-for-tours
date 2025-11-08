@@ -1,141 +1,142 @@
-import type { FormEvent } from 'react';
-import { useState } from 'react';
 import { Layout } from '../../components/layout/Layout';
 import { SectionHeading } from '../../components/common/SectionHeading';
 import styles from './AboutPage.module.css';
-
-interface ContactFormState {
-  name: string;
-  email: string;
-  phone: string;
-  message: string;
-}
-
-const initialState: ContactFormState = {
-  name: '',
-  email: '',
-  phone: '',
-  message: '',
-};
+import { useContent } from '../../hooks/useContent';
 
 export function AboutPage() {
-  const [form, setForm] = useState<ContactFormState>(initialState);
-  const [submitted, setSubmitted] = useState(false);
+  const { content } = useContent();
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setSubmitted(true);
-    setForm(initialState);
-  };
+  const overviewParagraphs = (content['about.body.overview'] ?? '')
+    .split('\n')
+    .map((paragraph) => paragraph.trim())
+    .filter(Boolean);
+
+  const whyItems = (content['about.why.list'] ?? '')
+    .split('\n')
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+  const serviceAreas = (content['about.serviceAreas'] ?? '')
+    .split('\n')
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+  const yachtKeywords = (content['about.keywords.yachts.list'] ?? '')
+    .split('\n')
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const tourKeywords = (content['about.keywords.tours.list'] ?? '')
+    .split('\n')
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const travelKeywords = (content['about.keywords.travel.list'] ?? '')
+    .split('\n')
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const summaryKeywords = (content['about.keywords.summary.list'] ?? '')
+    .split('\n')
+    .map((item) => item.trim())
+    .filter(Boolean);
 
   return (
     <Layout>
       <SectionHeading
-        eyebrow="About Us"
-        title="Blue Horizon Travel — Crafted Journeys Across the Emirates"
-        subtitle="A concierge-style travel company built on trust, local expertise and a passion for hospitality."
+        eyebrow="About GoBlue Travels"
+        title={content['about.heading.title']}
+        subtitle={content['about.heading.subtitle']}
       />
 
       <div className={styles.layout}>
         <div className={styles.content}>
-          <p>
-            For more than a decade, Blue Horizon Travel has curated bespoke tours, private yacht
-            experiences and luxury car rentals for discerning travellers. With teams in Dubai and Abu
-            Dhabi, we orchestrate every detail — from multilingual guides and VIP access to onboard
-            catering, chauffeurs and last-minute changes.
-          </p>
-          <div className={styles.highlight}>
-            Our promise is simple: memorable journeys delivered with impeccable service and
-            transparency. Every itinerary is vetted by our concierge team and supported by trusted
-            partners on the ground.
-          </div>
+          {overviewParagraphs.map((paragraph) => (
+            <p key={paragraph.slice(0, 30)}>{paragraph}</p>
+          ))}
 
-          <div className={styles.stats}>
-            <div className={styles.stat}>
-              <span className={styles.statValue}>10+</span>
-              <span>Years crafting experiences</span>
-            </div>
-            <div className={styles.stat}>
-              <span className={styles.statValue}>75+</span>
-              <span>Signature tours & attractions</span>
-            </div>
-            <div className={styles.stat}>
-              <span className={styles.statValue}>4.9/5</span>
-              <span>Average guest rating</span>
-            </div>
+          <div className={styles.highlight}>{content['about.body.yachts']}</div>
+
+          <p>{content['about.body.tours']}</p>
+          <p>{content['about.body.holidays']}</p>
+
+          <div className={styles.serviceAreas}>
+            <div className={styles.sectionTitle}>Service Locations</div>
+            <ul>
+              {serviceAreas.map((area) => (
+                <li key={area}>{area}</li>
+              ))}
+            </ul>
           </div>
         </div>
 
-        <div className={styles.formWrapper}>
-          <div className={styles.formTitle}>Request a Call Back</div>
-          {submitted && <div className={styles.message}>Thank you! We will contact you shortly.</div>}
-          <form className={styles.form} onSubmit={handleSubmit}>
-            <div className={styles.inputGroup}>
-              <label className={styles.label} htmlFor="name">
-                Full Name
-              </label>
-              <input
-                className={styles.input}
-                id="name"
-                name="name"
-                placeholder="John Doe"
-                required
-                value={form.name}
-                onChange={(event) => setForm((prev) => ({ ...prev, name: event.target.value }))}
-              />
+        <div className={styles.sidebar}>
+          <div className={styles.card}>
+            <div className={styles.sectionTitle}>{content['about.why.title']}</div>
+            <ul className={styles.list}>
+              {whyItems.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+
+          <div className={styles.card}>
+            <div className={styles.sectionTitle}>{content['about.keywords.yachts.title']}</div>
+            <div className={styles.tagGrid}>
+              {yachtKeywords.map((keyword) => (
+                <span key={keyword} className={styles.tag}>
+                  {keyword}
+                </span>
+              ))}
             </div>
 
-            <div className={styles.inputGroup}>
-              <label className={styles.label} htmlFor="email">
-                Email
-              </label>
-              <input
-                className={styles.input}
-                id="email"
-                type="email"
-                name="email"
-                placeholder="you@example.com"
-                required
-                value={form.email}
-                onChange={(event) => setForm((prev) => ({ ...prev, email: event.target.value }))}
-              />
+            <div className={styles.divider} />
+
+            <div className={styles.sectionTitle}>{content['about.keywords.tours.title']}</div>
+            <div className={styles.tagGrid}>
+              {tourKeywords.map((keyword) => (
+                <span key={keyword} className={styles.tag}>
+                  {keyword}
+                </span>
+              ))}
             </div>
 
-            <div className={styles.inputGroup}>
-              <label className={styles.label} htmlFor="phone">
-                WhatsApp / Phone
-              </label>
-              <input
-                className={styles.input}
-                id="phone"
-                name="phone"
-                placeholder="+971 50 000 0000"
-                required
-                value={form.phone}
-                onChange={(event) => setForm((prev) => ({ ...prev, phone: event.target.value }))}
-              />
+            <div className={styles.divider} />
+
+            <div className={styles.sectionTitle}>{content['about.keywords.travel.title']}</div>
+            <div className={styles.tagGrid}>
+              {travelKeywords.map((keyword) => (
+                <span key={keyword} className={styles.tag}>
+                  {keyword}
+                </span>
+              ))}
             </div>
 
-            <div className={styles.inputGroup}>
-              <label className={styles.label} htmlFor="message">
-                Tell us about your plans
-              </label>
-              <textarea
-                className={styles.textarea}
-                id="message"
-                name="message"
-                rows={4}
-                placeholder="Preferred date, group size, occasion..."
-                required
-                value={form.message}
-                onChange={(event) => setForm((prev) => ({ ...prev, message: event.target.value }))}
-              />
-            </div>
+            <div className={styles.divider} />
 
-            <button className={styles.submit} type="submit">
-              Send Request
-            </button>
-          </form>
+            <div className={styles.sectionTitle}>{content['about.keywords.summary.title']}</div>
+            <div className={styles.tagGrid}>
+              {summaryKeywords.map((keyword) => (
+                <span key={keyword} className={styles.tag}>
+                  {keyword}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className={styles.card}>
+            <div className={styles.sectionTitle}>Speak to Our Concierge</div>
+            <p>
+              Call or WhatsApp us anytime for tailored itineraries, yacht availability, and same-day
+              reservations.
+            </p>
+            <a className={styles.primaryButton} href={content['contact.whatsappLink']} target="_blank" rel="noreferrer">
+              WhatsApp GoBlue
+            </a>
+            <a className={styles.secondaryButton} href={content['contact.phoneLink']}>
+              Call {content['contact.phone']}
+            </a>
+            <a className={styles.linkButton} href={`mailto:${content['contact.email']}`}>
+              {content['contact.email']}
+            </a>
+          </div>
         </div>
       </div>
     </Layout>

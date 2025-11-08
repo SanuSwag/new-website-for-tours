@@ -1,18 +1,16 @@
 import { FaWhatsapp } from 'react-icons/fa';
 import styles from './FloatingWhatsapp.module.css';
-
-const WHATSAPP_URL = 'https://wa.me/+971505785164?text=Hello%20Blue%20Horizon%20Travel!';
+import { useContent } from '../../hooks/useContent';
 
 export function FloatingWhatsapp() {
+  const { content } = useContent();
+  const whatsappLink = content['contact.whatsappLink'] ?? 'https://wa.me/+971561052958';
+  const label = content['contact.whatsappLabel'] ?? 'WhatsApp Us';
+
   return (
-    <a
-      className={styles.button}
-      href={WHATSAPP_URL}
-      target="_blank"
-      rel="noreferrer"
-    >
+    <a className={styles.button} href={whatsappLink} target="_blank" rel="noreferrer">
       <FaWhatsapp className={styles.icon} />
-      WhatsApp Us
+      {label}
     </a>
   );
 }

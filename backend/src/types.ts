@@ -15,6 +15,7 @@ export interface Service extends BaseEntity {
   gallery: string[];
   highlights?: string[];
   category?: string;
+  bestSeller?: boolean;
 }
 
 export interface Yacht extends BaseEntity {
@@ -30,6 +31,9 @@ export interface Yacht extends BaseEntity {
   gallery: string[];
   amenities?: string[];
   availabilityStatus: 'available' | 'unavailable' | 'maintenance';
+  minimumHours?: number;
+  category?: string;
+  bestSeller?: boolean;
 }
 
 export interface Car extends BaseEntity {
@@ -44,6 +48,7 @@ export interface Car extends BaseEntity {
   featuredImage: string;
   gallery: string[];
   features?: string[];
+  bestSeller?: boolean;
 }
 
 export interface BlogPost extends BaseEntity {
@@ -54,5 +59,18 @@ export interface BlogPost extends BaseEntity {
   publishedAt: string;
   featuredImage: string;
   tags?: string[];
+}
+
+export interface WaterSport extends BaseEntity {
+  name: string;
+  description: string;
+  priceFrom: number;
+  currency: string;
+  duration?: string;
+  featuredImage: string;
+  gallery: string[];
+  highlights?: string[];
+  category?: string;
+  bestSeller?: boolean;
 }
 

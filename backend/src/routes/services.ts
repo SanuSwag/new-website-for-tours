@@ -4,6 +4,7 @@ import type { Service } from '../types';
 import { asyncHandler } from '../utils/asyncHandler';
 import { readCollection, writeCollection } from '../utils/fileDb';
 import { uniqueSlug } from '../utils/slugify';
+import { requireAdmin } from '../middleware/requireAdmin';
 
 const router = express.Router();
 
@@ -32,6 +33,7 @@ router.get(
 
 router.post(
   '/',
+  requireAdmin,
   asyncHandler(async (req, res) => {
     const incoming = req.body as Partial<Service>;
 
@@ -57,6 +59,7 @@ router.post(
       featuredImage: incoming.featuredImage ?? '',
       gallery: incoming.gallery ?? [],
       highlights: incoming.highlights ?? [],
+      bestSeller: incoming.bestSeller ?? false,
     };
 
     if (incoming.duration !== undefined) {
@@ -74,6 +77,7 @@ router.post(
 
 router.put(
   '/:id',
+  requireAdmin,
   asyncHandler(async (req, res) => {
     const { id } = req.params;
     const updates = req.body as Partial<Service>;
@@ -105,6 +109,10 @@ router.put(
       ...current,
       ...sanitizedUpdates,
       slug: nextSlug,
+      bestSeller:
+        updates.bestSeller !== undefined
+          ? updates.bestSeller
+          : current.bestSeller ?? false,
     };
 
     services[index] = updated;
@@ -115,6 +123,7 @@ router.put(
 
 router.delete(
   '/:id',
+  requireAdmin,
   asyncHandler(async (req, res) => {
     const { id } = req.params;
     const services = await readCollection<Service>('services');

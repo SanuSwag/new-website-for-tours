@@ -23,9 +23,11 @@ export function CarsPage() {
           <div className={styles.state}>Unable to load cars at the moment.</div>
         ) : cars && cars.length > 0 ? (
           <div className={styles.grid}>
-            {cars.map((car) => (
-              <CarCard key={car.id} car={car} />
-            ))}
+            {[...cars]
+              .sort((a, b) => Number(b.bestSeller ?? false) - Number(a.bestSeller ?? false))
+              .map((car) => (
+                <CarCard key={car.id} car={car} />
+              ))}
           </div>
         ) : (
           <div className={styles.state}>Our car collection is being updated.</div>

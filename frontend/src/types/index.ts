@@ -15,6 +15,7 @@ export interface Service extends Identifiable {
   gallery: string[];
   highlights?: string[];
   category?: string;
+  bestSeller?: boolean;
 }
 
 export interface Yacht extends Identifiable {
@@ -30,6 +31,9 @@ export interface Yacht extends Identifiable {
   gallery: string[];
   amenities?: string[];
   availabilityStatus: 'available' | 'unavailable' | 'maintenance';
+  minimumHours?: number;
+  category?: string;
+  bestSeller?: boolean;
 }
 
 export interface Car extends Identifiable {
@@ -44,6 +48,7 @@ export interface Car extends Identifiable {
   featuredImage: string;
   gallery: string[];
   features?: string[];
+  bestSeller?: boolean;
 }
 
 export interface BlogPost extends Identifiable {
@@ -62,5 +67,26 @@ export interface ApiListResponse<T> {
 
 export interface ApiItemResponse<T> {
   data: T;
+}
+
+export interface WaterSport extends Identifiable {
+  name: string;
+  description: string;
+  priceFrom: number;
+  currency: string;
+  duration?: string;
+  featuredImage: string;
+  gallery: string[];
+  highlights?: string[];
+  category?: string;
+  bestSeller?: boolean;
+}
+
+export interface UploadedFile {
+  url: string;
+  filename: string;
+  originalName: string;
+  mimeType: string;
+  size: number;
 }
 

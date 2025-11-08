@@ -12,12 +12,31 @@
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
-.brand {
-  font-size: 1.25rem;
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.brandLogo {
+  width: 58px;
+  height: auto;
+}
+
+.brandName {
+  font-size: 1.15rem;
   font-weight: 700;
-  letter-spacing: 0.08rem;
-  margin-bottom: 0.75rem;
-  color: var(--color-secondary);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(247, 249, 255, 0.95);
+}
+
+.brandTagline {
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(247, 249, 255, 0.55);
 }
 
 .description {

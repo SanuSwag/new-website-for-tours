@@ -6,59 +6,82 @@
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(8, 18, 46, 0.92);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(200, 148, 39, 0.25);
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 10% 10%, rgba(79, 157, 252, 0.28), transparent 50%),
+    radial-gradient(circle at 90% 0%, rgba(242, 179, 72, 0.25), transparent 55%),
+    rgba(4, 9, 21, 0.9);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(242, 179, 72, 0.18);
+  pointer-events: none;
 }
 
 .inner {
+  position: relative;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 1.75rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: var(--header-height);
+  gap: 1rem;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  color: var(--color-secondary);
+  gap: 0.9rem;
   text-decoration: none;
-  font-weight: 700;
-  font-size: 1.25rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1rem;
+  color: inherit;
 }
 
-.brandMark {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, var(--color-secondary), #f8d176);
-  color: var(--color-dark);
-  font-weight: 800;
-  font-size: 1.1rem;
-  box-shadow: 0 10px 30px rgba(200, 148, 39, 0.35);
+.brandLogo {
+  width: 46px;
+  height: auto;
+}
+
+.brandCopy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brandName {
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-light);
+}
+
+.brandTagline {
+  font-size: 0.7rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(247, 249, 255, 0.6);
 }
 
 .nav {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.6rem;
+  flex-wrap: nowrap;
 }
 
 .navLink {
   position: relative;
-  color: var(--color-light);
+  color: rgba(247, 249, 255, 0.88);
   text-decoration: none;
   font-weight: 500;
-  letter-spacing: 0.05rem;
+  letter-spacing: 0.04em;
+  font-size: 0.95rem;
   transition: color 0.2s ease;
+  white-space: nowrap;
 }
 
 .navLink::after {
@@ -83,15 +106,17 @@
 }
 
 .cta {
-  border: 1px solid rgba(200, 148, 39, 0.8);
+  border: 1px solid rgba(242, 179, 72, 0.6);
   border-radius: 999px;
-  padding: 0.35rem 1rem;
+  padding: 0.4rem 1.35rem;
   transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .cta:hover {
   background: var(--color-secondary);
-  color: var(--color-dark);
+  color: #121221;
   transform: translateY(-1px);
 }
 
@@ -104,24 +129,66 @@
   cursor: pointer;
 }
 
+@media (max-width: 1100px) {
+  .inner {
+    padding: 0 1.25rem;
+  }
+
+  .nav {
+    gap: 1.2rem;
+  }
+}
+
 @media (max-width: 900px) {
   .nav {
     position: fixed;
     inset: 0;
-    background: rgba(8, 18, 46, 0.97);
+    background: rgba(4, 9, 21, 0.96);
     flex-direction: column;
     justify-content: center;
     gap: 1.5rem;
     transform: translateY(-100%);
     transition: transform 0.3s ease;
+    padding: 5rem 1.75rem 3rem;
+    text-align: center;
+    z-index: 200;
+    pointer-events: none;
   }
 
   .navOpen {
     transform: translateY(0);
+    pointer-events: auto;
   }
 
   .toggle {
     display: block;
+    padding: 0.35rem 0.65rem;
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .navLink,
+  .navLink::after {
+    font-size: 1.125rem;
+  }
+
+  .cta {
+    margin-top: 1rem;
+  }
+
+  .brandCopy {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .brand {
+    gap: 0.5rem;
+  }
+
+  .brandLogo {
+    width: 40px;
   }
 }
 

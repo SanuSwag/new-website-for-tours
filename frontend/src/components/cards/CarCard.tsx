@@ -16,6 +16,7 @@ export function CarCard({ car }: CarCardProps) {
         <span className={styles.badge}>
           <FaCarSide /> {car.available ? 'Available' : 'Not Available'}
         </span>
+        {car.bestSeller ? <span className={styles.ribbon}>Best Seller</span> : null}
       </div>
 
       <div className={styles.body}>

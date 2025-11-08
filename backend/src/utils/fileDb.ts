@@ -1,15 +1,16 @@
 import { promises as fs } from 'fs';
 import path from 'path';
 
-type CollectionName = 'services' | 'yachts' | 'cars' | 'blog';
+type CollectionName = 'services' | 'yachts' | 'cars' | 'blog' | 'watersports';
 
-const dataDir = path.resolve(__dirname, '..', 'data');
+const dataDir = path.resolve(__dirname, '..', '..', 'data');
 
 const fileMap: Record<CollectionName, string> = {
   services: 'services.json',
   yachts: 'yachts.json',
   cars: 'cars.json',
   blog: 'blog.json',
+  watersports: 'watersports.json',
 };
 
 async function ensureFileExists(filePath: string) {

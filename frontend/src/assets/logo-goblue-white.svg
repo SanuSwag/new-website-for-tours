@@ -1,0 +1,14 @@
+<svg width="360" height="100" viewBox="0 0 360 100" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#ffffff" font-family="Poppins, Arial, sans-serif" font-weight="700">
+    <text x="0" y="70" font-size="72" letter-spacing="2">go</text>
+    <text x="145" y="70" font-size="72" letter-spacing="2">blue</text>
+  </g>
+  <g transform="translate(72 30)">
+    <circle cx="0" cy="20" r="22" fill="#ffffff" opacity="0.15" />
+    <path d="M-6 30 L0 12 L6 30 L0 24 Z" fill="#ffffff" />
+  </g>
+  <text x="148" y="92" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="3" fill="#ffffff">
+    BEST TOUR GUIDE IN UAE
+  </text>
+</svg>
+

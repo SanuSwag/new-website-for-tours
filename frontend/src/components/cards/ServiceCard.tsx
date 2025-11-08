@@ -19,6 +19,7 @@ export function ServiceCard({ service }: ServiceCardProps) {
           loading="lazy"
         />
         {service.duration ? <span className={styles.badge}>{service.duration}</span> : null}
+        {service.bestSeller ? <span className={styles.ribbon}>Best Seller</span> : null}
       </div>
 
       <div className={styles.body}>

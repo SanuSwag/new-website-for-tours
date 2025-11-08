@@ -2,28 +2,39 @@ import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import styles from './Header.module.css';
+import { useContent } from '../../hooks/useContent';
+import logoColor from '../../assets/logo-goblue-color.svg';
 
-const navItems = [
+const NAV_ITEMS = [
   { label: 'Home', path: '/' },
   { label: 'About', path: '/about' },
   { label: 'Blog', path: '/blog' },
-  { label: 'Our Services', path: '/services' },
-  { label: 'Book a Yacht', path: '/yachts' },
-  { label: 'Car Rental', path: '/cars' },
+  { label: 'Services', path: '/services' },
+  { label: 'Yacht Rental', path: '/yachts' },
+  { label: 'Water Sports', path: '/watersports' },
+  { label: 'Rent a Car', path: '/cars' },
   { label: 'Contact', path: '/contact' },
 ];
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { content } = useContent();
 
   const closeMenu = () => setMenuOpen(false);
 
+  const primaryCtaLabel = content['home.hero.primaryLabel'];
+  const primaryCtaLink = content['home.hero.primaryLink'];
+
   return (
     <header className={styles.header}>
+      <div className={styles.overlay} />
       <div className={styles.inner}>
         <NavLink to="/" className={styles.brand} onClick={closeMenu}>
-          <span className={styles.brandMark}>BH</span>
-          Blue Horizon Travel
+          <img src={logoColor} alt={content['brand.name']} className={styles.brandLogo} />
+          <span className={styles.brandCopy}>
+            <span className={styles.brandName}>{content['brand.name']}</span>
+            <span className={styles.brandTagline}>{content['brand.tagline']}</span>
+          </span>
         </NavLink>
 
         <button
@@ -36,10 +47,11 @@ export function Header() {
         </button>
 
         <nav className={`${styles.nav} ${menuOpen ? styles.navOpen : ''}`}>
-          {navItems.map((item) => (
+          {NAV_ITEMS.map((item) => (
             <NavLink
               key={item.path}
               to={item.path}
+              end={item.path === '/'}
               className={({ isActive }) =>
                 `${styles.navLink} ${isActive ? styles.navLinkActive : ''}`
               }
@@ -49,11 +61,11 @@ export function Header() {
             </NavLink>
           ))}
           <NavLink
-            to="/contact"
+            to={primaryCtaLink ?? '/contact'}
             className={`${styles.navLink} ${styles.cta}`}
             onClick={closeMenu}
           >
-            Plan Your Trip
+            {primaryCtaLabel ?? 'Plan Your Trip'}
           </NavLink>
         </nav>
       </div>
